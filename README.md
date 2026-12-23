@@ -1,3 +1,9 @@
+## AI Assistance Declaration
+
+I used ChatGPT (GPT-6.2) on December 23, 2026, for Markdown documentation, R code guidance, and verification instructions. The prompts and key responses will be documented in the AI Prompt Appendix. I verified the calculated averages using RStudio, LibreOffice Calc, and an independent self-check. All final calculations were executed by me. I am responsible for the accuracy and originality of this work.
+
+---
+
 # Student Performance Analysis
 
 **Course:** BDA400 - Data Science Tools and Techniques  
@@ -78,9 +84,3 @@ The main prompts focused on README structure, Markdown formatting, project docum
 I refined the documentation to improve readability, section organization, and clarity. I executed the R script in RStudio and independently verified the three mean values using LibreOffice Calc. I also performed a self-check using the sum and count of study hours.
 
 All final calculations were performed in RStudio and LibreOffice Calc. I am responsible for the accuracy and originality of my work.
-## AI Assistance Declaration
-
-I used ChatGPT (GPT-6.2) on December 23, 2026, for Markdown documentation, R code guidance, and verification instructions. The prompts and key responses will be documented in the AI Prompt Appendix. I verified the calculated averages using RStudio, LibreOffice Calc, and an independent self-check. All final calculations were executed by me. I am responsible for the accuracy and originality of this work.
-
----
-

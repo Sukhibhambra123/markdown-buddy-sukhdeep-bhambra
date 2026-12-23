@@ -22,7 +22,9 @@ The analysis uses synthetic student data containing four variables:
 - Examination score
 
 A random seed of 123 ensures reproducibility. No real student
-information is used. \# Analysis
+information is used.
+
+# Analysis
 
 The following code runs the student performance analysis script.
 
